@@ -1,0 +1,12 @@
+{
+  "name": "ideb-sports-tizen",
+  "version": "1.0.0",
+  "description": "iDEB Sports web launcher with remote-controlled pointer",
+  "packageType": "mods",
+  "appName": "iDEB Sports",
+  "websiteURL": "https://idebsports.ly/livestream.php",
+  "main": "main.js",
+  "keys": [
+    "ColorF3Blue"
+  ]
+}
